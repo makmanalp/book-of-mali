@@ -21,23 +21,33 @@ Much love,
 
 ## Install
 
-Copy the `book-of-mali` folder (the one with `SKILL.md` in it) into your Claude Code skills folder:
+The skills use the open [Agent Skills](https://agentskills.io/specification) format, so the same folder works in Claude Code and in Codex (and other agents that read the format).
+
+The easiest way to keep it up to date is to clone the repo once and symlink the skill into each agent's skills folder:
 
 ```
-cp -R book-of-mali ~/.claude/skills/
+git clone https://github.com/makmanalp/book-of-mali ~/book-of-mali
+mkdir -p ~/.claude/skills ~/.agents/skills
+ln -s ~/book-of-mali/book-of-mali ~/.claude/skills/book-of-mali   # Claude Code
+ln -s ~/book-of-mali/book-of-mali ~/.agents/skills/book-of-mali   # Codex
 ```
 
-That makes it available in all your projects. Copy `book-of-yourself` the same way if you want that one too. For a single project, copy it into that project's `.claude/skills/` instead.
+A `git pull` then updates both. Or just copy the `book-of-mali` folder (the one with `SKILL.md` in it) into either folder with `cp -R`. Do the same with `book-of-yourself` if you want that one too.
+
+For a single project, put it in that project's `.claude/skills/` (Claude Code) or `.agents/skills/` (Codex) instead.
 
 ## Use
 
-It can trigger on its own, but skills get skipped easily, so tell your agent when to reach for it. This appends a short list of specific triggers (and the explicit invocations: "consult the book of Mali", "what would Mali do/say", "wwmd", "wwms") to your global `CLAUDE.md`:
+It can trigger on its own, but skills get skipped easily, so tell your agent when to reach for it. [`instructions-snippet.md`](instructions-snippet.md) is a short list of specific triggers (and the explicit invocations: "consult the book of Mali", "what would Mali do/say", "wwmd", "wwms"). Append it to your agent's global instructions file:
 
 ```
-cat claude-md-snippet.md >> ~/.claude/CLAUDE.md
+cat instructions-snippet.md >> ~/.claude/CLAUDE.md    # Claude Code
+cat instructions-snippet.md >> ~/.codex/AGENTS.md     # Codex
 ```
 
-For one repo only, append it to that repo's `CLAUDE.md` instead. The snippet is in [`claude-md-snippet.md`](claude-md-snippet.md) if you'd rather paste it by hand or trim it.
+For one repo only, append it to that repo's `CLAUDE.md` or `AGENTS.md` instead, or paste and trim it by hand.
+
+**Codex note:** recent Codex CLI versions show the model only each skill's name, not its description, so Codex won't pick up "book-of-mali" by itself. Use the snippet above, mention it directly (`$book-of-mali`), or turn descriptions back on with `omit_skill_descriptions = false` under `[features]` in `~/.codex/config.toml`.
 
 Then just work normally, or ask directly: "consult the book of Mali on this diff", "wwmd here?"
 
@@ -45,6 +55,7 @@ Then just work normally, or ask directly: "consult the book of Mali on this diff
 
 - `book-of-mali/SKILL.md`: the stance, how to scale the advice to the project, how to explain things, and a map of the rest.
 - `book-of-mali/references/`: one file per topic: `review`, `debugging`, `design`, `deciding`, `changing-live`, `performance`, `observability`, `tests-and-agents`, and `watercooler` (how to disagree, handle incidents, and when to break the rules).
+- `book-of-mali/agents/openai.yaml` and `book-of-mali/assets/`: a display name and icon for the ChatGPT/Codex skill picker. Other agents ignore them.
 
 You, too, have lived to be worthy of a book. Go forth and canonize yourself: [`book-of-yourself/`](book-of-yourself/SKILL.md) is how this one was made.
 

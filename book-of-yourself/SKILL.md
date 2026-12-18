@@ -20,7 +20,7 @@ It took one long working session plus a lot of back-and-forth with the person. T
 7. **Write the skill.** A front page plus one reference file per topic, cross-linked. See "writing the skill".
 8. **Make a review list** for the person: every internal tool mentioned, quotes from private channels, points with no source.
 9. **Evaluate.** Check that it triggers on realistic prompts that never mention it, stays quiet on unrelated ones, and opens the right reference file. See "evaluating".
-10. **Package and share.** The skill is just a folder: copy it into `~/.claude/skills/` (or a project's `.claude/skills/`), or put it in a repo for others to copy.
+10. **Package and share.** The skill is just a folder in the open Agent Skills format: copy or symlink it into `~/.claude/skills/` for Claude Code or `~/.agents/skills/` for Codex (or a project's `.claude/skills/` or `.agents/skills/`), or put it in a repo for others to copy. Recent Codex versions show the model only skill names, not descriptions, so a name that says what the skill is for (or an `AGENTS.md` snippet) matters there.
 
 ## The brief
 
@@ -51,11 +51,11 @@ In rough order of value, for an engineer:
 - **Cross-links at natural moments**, five to eight per file. Only the front page loads when the skill triggers; reference files are read on demand, so links are how an agent finds them.
 - **A section on when the person breaks their own rules**, and the pattern behind it. This is what stops an agent from turning a book of advice into a rulebook.
 - **The description** names concrete situations (reviewing before a push, a flaky bug, choosing a database, making something faster), with the fun invocations ("what would <name> do") last. Under 1024 characters.
-- **A `CLAUDE.md` snippet** with specific triggers, for people who want to make sure it fires.
+- **An instructions snippet** (for `CLAUDE.md` or `AGENTS.md`) with specific triggers, for people who want to make sure it fires.
 
 ## Evaluating
 
-Run real headless Claude Code sessions (`claude -p "..."`) in a scratch project with the skill copied into its `.claude/skills/`, plus a small, deliberately messy fixture (a diff with a swallowed exception, a query per row, a copy-pasted function, a flaky test).
+Run real headless agent sessions (`claude -p "..."` for Claude Code, `codex exec "..."` for Codex) in a scratch project with the skill copied into its `.claude/skills/` or `.agents/skills/`, plus a small, deliberately messy fixture (a diff with a swallowed exception, a query per row, a copy-pasted function, a flaky test).
 
 - **Routing mode first:** six or so realistic prompts that never mention the book, plus two that shouldn't trigger it. Fix the description until they route right.
 - **Full mode second:** a few real sessions, then read which reference files each one opened and whether the answer shows the book's habits.
