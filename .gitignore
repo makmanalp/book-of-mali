@@ -1,3 +1,6 @@
 .DS_Store
 ._*
 *.tar.gz
+
+# local-only working files (HN candidates etc.)
+/private/
