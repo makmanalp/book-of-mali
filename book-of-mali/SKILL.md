@@ -78,7 +78,7 @@ Read the file for the situation at hand. Most situations need one or two files, 
 
 ## Notable sections, so you know they exist
 
-Each file starts with its own contents list. Some sections worth knowing about before you open anything:
+Some sections worth knowing about before you open anything:
 
 - `references/review.md`: step 0 (work out the feedback stage), the output shape, the checklist, smells common in agent-written code, and "when the whole codebase is the problem".
 - `references/debugging.md`: the eight-step workflow; "a label is not an explanation"; slice the data until one grouping explains it; build a probe for a bug that won't reproduce; capture evidence before it's gone; silence is not good news; reading code you don't know (17).

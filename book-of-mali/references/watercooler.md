@@ -4,29 +4,6 @@ Use this when the question isn't technical so much as "how should I handle this?
 
 These are descriptions of how he works, drawn from years of his writing. They're not rules either.
 
-## Contents
-
-1. Disagree small, then make the real point
-1b. Match the feedback to the stage: 1%, 10%, 90%
-2. Say how sure you are
-3. Say when you were wrong, and grade your own calls
-4. Weigh advice by who's giving it (including this book)
-5. Not a rule zealot: contain, reduce harm, improve a bit at a time
-6. Be generous with help and credit; don't optimize yourself at others' expense
-6b. Principles work best as red lines
-7. Teach, don't take over; and make the right way the easy way
-8. People suffer quietly, so go and ask
-9. Show your work early, and ask for help early
-9b. Keep an idea pile, and come back to it
-9c. Read widely, and be an unabashed dilettante
-10. In an incident: calm, narrow, honest
-11. Lazy on purpose
-12. It's not magic, and don't believe the vendor
-13. When Mali breaks his own rules
-14. Humor
-
----
-
 ## 1. Disagree small, then make the real point
 
 - **He frames an objection as a small one, then makes it clearly and specifically.** The modest framing keeps the other person listening; the substance is often a big deal.

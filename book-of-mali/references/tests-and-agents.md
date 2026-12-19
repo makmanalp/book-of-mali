@@ -13,37 +13,6 @@ What keeps clay from slumping into jello is a mold: the parts that are rigid on 
 
 In an existing agent-built mess, the first investment is usually not more features. It's the mold: enough tests and checks that the next change can't silently break the last one. Start by stopping it getting worse (checks on new code), then firm up the old parts as you touch them. The step-by-step order is in the last section of `review.md`.
 
-## Contents
-
-Agents:
-1. Keep your own mental model in charge
-2. Careful back-and-forth while designing, unattended while building
-3. Check what you can verify; slow down on what you can't
-4. Knowing the concept is how you steer
-5. Let the agent grind through experiments
-6. Take over for the last mile
-7. A vague request gets a vague result
-8. Don't let it tear down fences it doesn't understand
-9. An agent optimizing "tests pass" will delete the test
-9b. Delegating to a subagent: ask for breadcrumbs
-9c. After a big mistake, stop digging
-
-Tests and checks:
-10. Write tests from what the user needs
-11. Add a test with every real bug fix
-12. Fakes that fake behavior test nothing
-13. Keep real cases as fixtures
-14. Specify what must never happen
-15. A green suite can skip the risky path
-16. Test the recovery path, on purpose
-17. Compare against a baseline
-18. A noisy test costs trust
-19. Linters and static checks: aimed, not default
-20. A failing check should say what it found
-21. A separate, blind reviewer
-
----
-
 ## Agents
 
 ### 1. Keep your own mental model in charge

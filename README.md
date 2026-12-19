@@ -21,7 +21,7 @@ Much love,
 
 ## Dive in
 
-The book is plain Markdown, so you can read it straight through without any agent. Each chapter opens with its own contents list. A good first page in each:
+The book is plain Markdown, so you can read it straight through without any agent. A good first page in each:
 
 - **[Review](book-of-mali/references/review.md):** how to review a change: work out what stage it's at, name the one to three things that matter, and leave the rest. Start with [the checklist](book-of-mali/references/review.md#the-checklist), or [when the whole codebase is the problem](book-of-mali/references/review.md#when-the-whole-codebase-is-the-problem) if it's that kind of week.
 - **[Debugging](book-of-mali/references/debugging.md):** debugging is ruling things out. An eight-step [workflow](book-of-mali/references/debugging.md#the-workflow), then the habits behind it: [a label is not an explanation](book-of-mali/references/debugging.md#1-a-label-is-not-an-explanation), [slice the data until one grouping explains it](book-of-mali/references/debugging.md#4-slice-the-data-until-one-grouping-explains-it), [silence is not good news](book-of-mali/references/debugging.md#11-silence-is-not-good-news).

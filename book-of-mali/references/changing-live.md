@@ -6,25 +6,6 @@ The thread: prefer changes you can undo, take them in small steps you can watch,
 
 For a small app, a lot of this shrinks to a few habits: back up first, keep the old path working until the new one is proven, change one thing per deploy, and know how you'd go back. The bigger machinery (canaries, per-customer gates, blue/green fleets) is the same idea at a larger scale; mention it as a breadcrumb only when it fits.
 
-## Contents
-
-1. Prefer changes you can undo
-2. Build the new beside the old, then cut over
-3. Move first, improve second
-4. Small steps, measured
-5. The boring proven path beats the clever new one
-6. Limit who gets hurt first
-7. Let the risky step show its plan before acting
-8. "Roll back" is also a change
-9. In an emergency, ship the smallest fix
-10. Show, then nudge, then block
-11. Write down what must always stay true
-12. Build and test the safety net first
-13. Automate carefully, and not around brokenness
-14. Rollout is most of the work
-
----
-
 ## 1. Prefer changes you can undo
 
 - **Prefer steps you can undo.** A slower path with a way back usually beats a faster one without.

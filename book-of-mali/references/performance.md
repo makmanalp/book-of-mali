@@ -6,26 +6,6 @@ The thread: measure, fix the biggest thing, measure again. Fix the work before y
 
 For a small app, performance problems almost always come from the app doing far more work than it needs to (the same query a hundred times, loading everything to use one row, no index), not from the language or the server being too small. Start there.
 
-## Contents
-
-1. Measure, fix one thing, measure again
-2. The bottleneck moves
-3. Fix the work before you buy hardware
-4. Structure beats micro-tweaks
-5. Physics: memory is fast, disk is slow, network is slower
-6. Small data hides sins until it doesn't
-7. Averages hide the spike
-8. Don't do the same work twice
-9. Precompute or batch the expensive part
-10. Which index matters more than how many
-11. A narrow job can beat the general tool
-12. A queue that grows will overflow: fail fast
-13. Don't hold something scarce while waiting on something slow
-14. Find where the time actually goes before turning knobs
-15. Sometimes "keep going" beats "go faster"
-
----
-
 ## 1. Measure, fix one thing, measure again
 
 - **Don't guess what's slow. Measure it, fix the biggest piece, confirm the fix worked, and only then move on.** Throwing changes at the wall wastes time and you won't know which one helped.

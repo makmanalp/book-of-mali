@@ -4,28 +4,6 @@ Use this when someone is deciding how to structure code, data or a system: a new
 
 The thread through all of it: arrange things according to how they'll be used, keep the mess walled off, and make the wrong thing hard to do by accident. Small, boring and obvious beats clever.
 
-## Contents
-
-1. Work backwards from the use case
-2. Shape the data to how it's used, and the API to the data
-3. Start from the facts, not the fashionable tool
-4. Every new component has to pay rent
-5. Mess is fine if it's contained
-6. ...but containment hides cost too
-7. Correct by design beats "we covered every edge case"
-8. One name, one meaning
-9. Say it once (DRY, at every level)
-10. Look for what you already have
-11. Build for change, not for every future
-12. Simple now, fast where the profiler says
-13. Every design is a tradeoff: put the cost where you rarely go
-14. Recast the problem as one that's already solved
-15. Scope protection to the fault
-16. Think in end-to-end paths
-17. Leave a trail: decisions, history, context
-
----
-
 ## 1. Work backwards from the use case
 
 - **Start from what the person using it needs to do, then derive the data, then the code.** Not the other way around. Most messes start as "I had this data lying around, so I built on it".

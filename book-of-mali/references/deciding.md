@@ -4,28 +4,6 @@ Use this when there are too many problems and it's unclear which to tackle, when
 
 The thread: find the biggest problem you can fix for the least effort, fix it, and repeat. Prefer small, reversible steps that teach you something. And if you can't decide, either you're missing information or it doesn't matter.
 
-## Contents
-
-1. Biggest problem, smallest effort, repeat
-2. Can't decide? Missing information, or it doesn't matter
-2b. For a real choice, list four or five options, then lay them on a spectrum
-3. When you don't know what you want, say what you definitely don't want
-4. Size the effort to the impact
-5. Doing nothing is a valid answer
-6. Turn doubts into pass/fail checks, and timebox them
-7. Get the smallest whole thing working, then ship something
-8. Do it by hand before you automate it
-9. Climb the maturity ladder one rung at a time
-10. Decide late, once the cheap version has taught you something
-11. Say what's out of scope
-12. Write down what your favorite option costs
-13. Ask what problem the request is for
-14. Prevention never gets a convenient week
-15. Define "done" as something you can measure
-16. Rules of thumb come with preconditions
-
----
-
 ## 1. Biggest problem, smallest effort, repeat
 
 - **Rank the problems by how much they hurt against how much it takes to fix them. Fix the best ratio. Then look again, because the list has changed.** Don't pick at random, and don't start with the hardest, most interesting one.

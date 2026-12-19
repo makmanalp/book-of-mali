@@ -6,30 +6,6 @@ The thread: a number is only as useful as your understanding of what it counts a
 
 For a small app this mostly means: errors that get recorded somewhere you'll see them (an error tracker, or at least a log you read), a request ID on every log line, a couple of numbers that tell you after a deploy whether things got worse, and error messages a human can act on. The rest is scaling up the same ideas.
 
-## Contents
-
-1. Know what a number actually counts
-2. What you can't see yet becomes visible only when it's too late
-3. "It's OK until it's not": no alarms doesn't mean no pain
-4. Small changes compound
-5. Lagging signals, and fixes that hide the signal
-6. Half-broken is harder to catch than broken
-7. A metric you can break down is evidence; one you can't is a number
-8. Link the number to the logs, the code and the caller
-9. Catch degradation right after a deploy
-10. Error messages are an interface
-11. Never let errors pass silently
-12. Alerts: actionable and significant, or not at all
-13. Chronic and acute are different problems
-14. Send the alert to whoever can act on it
-15. Know your audience
-16. Measure what people feel, not what's easy to count
-17. Every chart has a resolution
-18. Compare against a baseline
-19. Think in failure modes, not components
-
----
-
 ## 1. Know what a number actually counts
 
 - **Before relying on a metric, find out exactly what it measures.** Otherwise you draw the wrong conclusion and do the wrong thing, with confidence. A misread number is also a classic source of wrong debugging labels (`debugging.md`, section 1).

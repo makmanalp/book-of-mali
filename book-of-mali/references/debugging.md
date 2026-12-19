@@ -19,28 +19,6 @@ Walk through this in order, skipping steps that obviously don't apply. Tell the 
 
 Agent note: the most common agent failure in debugging is skipping to step 8: changing code until the error message goes away. That often hides the bug rather than fixing it. Push back on that, gently, with this list.
 
-## Contents
-
-1. A label is not an explanation
-2. "I see something bad, what changed?"
-3. Correlation gives suspects, not culprits
-4. Slice the data until one grouping explains it
-5. Narrow by elimination
-6. Keep a written log of hypotheses
-7. Run your own experiments, with a control
-8. For a bug that won't reproduce, build a probe
-9. Shorten the loop and make resets cheap
-10. Capture evidence at the time
-11. Silence is not good news
-12. Believe the measurement over the theory
-13. Read other people's evidence critically too
-14. Check the setting you assumed
-15. Check each hop in the chain
-16. Stop the pain first, explain later
-17. Reading code you don't know
-
----
-
 ## 1. A label is not an explanation
 
 - **"Network blip", "race condition", "it's flaky", "the cache" are names for "we don't know yet".** Treat them as open questions, not answers.
