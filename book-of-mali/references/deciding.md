@@ -97,6 +97,7 @@ The thread: find the biggest problem you can fix for the least effort, fix it, a
   - Check: is this a big architecture decision made before anything has run? Could a small version run first and inform it?
   - Check: is this protecting against a failure that has never happened and wouldn't matter much if it did?
   - Mali's version, on whether to build a big shared library: start with a small wrapper "for our current use case which we can start building up as we go, look at how big and complex that might get, learn from that, then revisit this at a more appropriate time." On a proposed safety check: "In my 2 years I've seen [this] exactly once... I honestly think adding a check would be over-zealous in this case".
+  - Or, in a line usually credited to Rumi (probably apocryphal): "As you start to walk on the way, the way appears."
 
 ## 11. Say what's out of scope
 
